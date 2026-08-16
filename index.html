@@ -1,0 +1,306 @@
+
+ 
+	
+	<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Wai</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #8ec5fc, #e0c3fc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .card {
+            width: 850px;
+            max-width: 95%;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 25px;
+            padding: 35px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+            animation: appear 1.5s ease;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 55px;
+            color: #333;
+            margin-bottom: 10px;
+
+            animation: title 2s ease-in-out infinite alternate;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .photo {
+            width: 420px;
+            max-width: 100%;
+            border-radius: 20px;
+            border: 8px solid white;
+
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+
+            transition: 0.4s;
+        }
+
+        .photo:hover {
+            transform: scale(1.03);
+        }
+
+        .date {
+            margin-top: 25px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #6c63ff;
+        }
+
+        .message-box {
+            margin: 25px auto;
+            max-width: 650px;
+            background: #f8f5ff;
+            border-radius: 20px;
+            padding: 25px;
+        }
+
+        .message-box h2 {
+            color: #6c63ff;
+            margin-bottom: 15px;
+        }
+
+        .message-box p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #444;
+        }
+
+        .wish {
+            font-size: 21px;
+            font-weight: bold;
+            color: #555;
+            margin: 25px 0;
+        }
+
+        .emojis {
+            font-size: 35px;
+            letter-spacing: 10px;
+            margin: 20px 0;
+        }
+
+        .footer {
+            margin-top: 25px;
+            color: #888;
+            font-size: 15px;
+        }
+
+        /* Floating balloons */
+
+        .balloon {
+            position: fixed;
+            font-size: 45px;
+            animation: float 4s ease-in-out infinite;
+            z-index: -1;
+        }
+
+        .balloon1 {
+            left: 5%;
+            top: 15%;
+        }
+
+        .balloon2 {
+            right: 7%;
+            top: 20%;
+            animation-delay: 1s;
+        }
+
+        .balloon3 {
+            left: 8%;
+            bottom: 15%;
+            animation-delay: 2s;
+        }
+
+        .balloon4 {
+            right: 8%;
+            bottom: 12%;
+            animation-delay: 3s;
+        }
+
+        /* Animations */
+
+        @keyframes float {
+
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-25px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+
+        }
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+        }
+
+        @keyframes title {
+
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.03);
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- Decorations -->
+
+    <div class="balloon balloon1">🎈</div>
+
+    <div class="balloon balloon2">🎈</div>
+
+    <div class="balloon balloon3">🎈</div>
+
+    <div class="balloon balloon4">🎈</div>
+
+
+
+    <!-- Birthday Card -->
+
+    <div class="card">
+
+
+        <!-- Title -->
+
+        <h1>Happy Birthday Wai 🎂</h1>
+
+        <p class="subtitle">
+            A little birthday page made just for you 🤍
+        </p>
+
+
+
+        <!-- Photo -->
+
+        <img src="wai.jpg" alt="Wai Birthday Photo" class="photo">
+
+
+
+        <!-- Birthday Date -->
+
+        <p class="date">
+            🎉 August 16, 2026 🎉
+        </p>
+
+
+
+        <!-- Message -->
+
+        <div class="message-box">
+
+            <h2>💌 A Little Birthday Message</h2>
+
+            <p>
+                Happy Birthday, Wai! 🎂
+                <br><br>
+
+                I hope your special day is filled with
+                happiness, laughter and beautiful memories.
+                <br><br>
+
+                May this new year of your life bring you
+                closer to everything you wish for.
+                Keep smiling, keep being yourself,
+                and enjoy every little moment. 🤍
+            </p>
+
+        </div>
+
+
+
+        <!-- Wish -->
+
+        <p class="wish">
+
+            ✨ Wishing you happiness, success and
+            lots of beautiful moments. ✨
+
+        </p>
+
+
+
+        <!-- Decorations -->
+
+        <div class="emojis">
+
+            🎂 🎈 🎁 ✨ 🤍 ✨ 🎁 🎈 🎂
+
+        </div>
+
+
+
+        <!-- Footer -->
+
+        <p class="footer">
+
+            Made with 🤍 for Wai
+
+        </p>
+
+
+    </div>
+
+
+</body>
+</html>
+
+</p>
+
+ </body>
+ </html> 
+
+
